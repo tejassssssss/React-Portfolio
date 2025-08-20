@@ -1,0 +1,31 @@
+.resume-section {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: var(--bg-primary, #111);
+  color: var(--text-color, #fff);
+}
+
+.resume-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.resume-section p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.resume-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #4cafef;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.resume-button:hover {
+  background: #2f89c5;
+}

@@ -1,0 +1,45 @@
+.skills {
+  padding: 100px 60px;
+  background: var(--bg-color);
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: var(--text-color);
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.skill-card {
+  background: #1e1e1e;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 180px;
+  text-align: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skill-card h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.skill-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  background: #292929;
+}
