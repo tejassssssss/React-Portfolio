@@ -1,10 +1,8 @@
-/* Dark Theme (default) */
 body.dark-theme {
   background-color: #111;
   color: white;
 }
 
-/* Light Theme */
 body.light-theme {
   background-color: #fff;
   color: #111;

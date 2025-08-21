@@ -31,6 +31,7 @@
   display: flex;
   justify-content: center;
   gap: 20px;
+  flex-wrap: wrap;
 }
 
 .btn {
@@ -53,4 +54,45 @@
 
 .btn.secondary:hover {
   background: #666;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .about {
+    padding: 60px 30px; 
+  }
+
+  .section-title {
+    font-size: 28px; 
+  }
+
+  .about-content p {
+    font-size: 16px;
+  }
+
+  .about-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .about-content p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
 }

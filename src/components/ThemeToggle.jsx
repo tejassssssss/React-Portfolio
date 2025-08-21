@@ -1,5 +1,5 @@
-// src/components/ThemeToggle.jsx
 import React, { useState, useEffect } from "react";
+import { Moon, Sun } from "lucide-react"; 
 import "./ThemeToggle.css";
 
 const ThemeToggle = () => {
@@ -16,12 +16,12 @@ const ThemeToggle = () => {
   }, [darkMode]);
 
   return (
-    <button 
-      className="theme-toggle" 
+    <button
+      className="theme-toggle"
       onClick={() => setDarkMode(!darkMode)}
       title="Toggle theme"
     >
-      {darkMode ? "🌙" : "☀️"}
+      {darkMode ? <Moon size={22} strokeWidth={2} /> : <Sun size={22} strokeWidth={2} />}
     </button>
   );
 };

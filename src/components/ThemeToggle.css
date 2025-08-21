@@ -3,10 +3,24 @@
   background: none;
   border: none;
   cursor: pointer;
-  color: inherit; /* inherit color from parent */
+  color: inherit;
+  z-index: 2000;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   transition: transform 0.2s ease, color 0.3s ease;
 }
 
 .theme-toggle:hover {
   transform: scale(1.2);
+}
+
+
+body.light-theme .theme-toggle svg {
+  color: #111; 
+}
+
+body.dark-theme .theme-toggle svg {
+  color: white;
 }

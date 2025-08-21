@@ -5,7 +5,7 @@ import "./Home.css";
 const Home = () => {
   return (
     <section id="home" className="home">
-      {/* Left Side Fixed Social Icons */}
+      
       <div className="home-socials">
         <a href="https://github.com/tejassssssss" target="_blank"><FaGithub /></a>
         <a href="https://www.linkedin.com/in/tejas-sonawane-b68954257/" target="_blank" ><FaLinkedin /></a>
@@ -13,7 +13,7 @@ const Home = () => {
         <a href="https://www.instagram.com/dev_0xtejas/" target="_blank" ><FaInstagram /></a>
       </div>
 
-      {/* Middle Content */}
+      
       <div className="home-content">
         <span className="hello">Hello! 👋</span>
         <h1 className="name">I’m <span>Tejas</span></h1>
@@ -27,7 +27,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Right Side Profile Image */}
+      
       <div className="home-image">
         <div className="circle-bg"></div>
         <img src="/profile.png" alt="Profile" className="profile-img" />

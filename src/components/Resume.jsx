@@ -1,4 +1,3 @@
-// src/components/Resume.jsx
 import React from "react";
 import "./Resume.css";
 

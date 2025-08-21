@@ -7,9 +7,10 @@
   background: #111;
   color: white;
   position: relative;
+  gap: 40px;
 }
 
-/* Social Icons (fixed on left side of screen) */
+
 .home-socials {
   position: fixed;
   left: 30px;
@@ -29,7 +30,7 @@
   color: #ffcc00;
 }
 
-/* Middle Content */
+
 .home-content {
   flex: 1;
   display: flex;
@@ -63,6 +64,7 @@
   display: flex;
   gap: 15px;
   margin-top: 15px;
+  flex-wrap: wrap;
 }
 .btn {
   padding: 12px 24px;
@@ -87,11 +89,12 @@
   color: black;
 }
 
-/* Right Side Image */
+
 .home-image {
   position: relative;
   width: 350px;
   height: 350px;
+  flex-shrink: 0;
 }
 .circle-bg {
   position: absolute;
@@ -110,4 +113,82 @@
   object-fit: cover;
   border-radius: 50%;
   z-index: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .home {
+    padding: 0 50px;
+    gap: 30px;
+  }
+
+  .name {
+    font-size: 2.2rem;
+  }
+
+  .tagline {
+    font-size: 1rem;
+  }
+
+  .home-image {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .home-content {
+    align-items: center;
+  }
+
+  .home-buttons {
+    justify-content: center;
+  }
+
+  .name {
+    font-size: 2rem;
+  }
+
+  .tagline {
+    font-size: 0.95rem;
+  }
+
+  .home-image {
+    width: 240px;
+    height: 240px;
+  }
+
+  .home-socials {
+    left: 10px;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    padding: 40px 20px;
+  }
+
+  .name {
+    font-size: 1.6rem;
+  }
+
+  .tagline {
+    font-size: 0.85rem;
+  }
+
+  .home-image {
+    width: 200px;
+    height: 200px;
+  }
+
+  .home-socials {
+    display: none;
+  }
 }
